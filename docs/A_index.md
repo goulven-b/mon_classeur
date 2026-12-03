@@ -7,7 +7,7 @@
 
 - Projet de site internet : Breizh_sailing.
 
-   Lien vers le site : 
+   Lien vers le site : goulven-b.github.io/breizh.sailing/
 
 - Chartre d'utilisation de la tablette
 
@@ -19,6 +19,8 @@
 
 - Cours sur l'analyse fonctionnelle Externe/Interne : [Analyse fonctionnelle](./Analyse_Fonctionnelle/Description)
 
-- Cours sur les différents type d'énergies et la chaîne de puissance : [énergies](./énergies/)
+- Cours sur les différents type d'énergies et la chaîne de puissance : [énergies](./énergies/description.md)
+
+- Cours sur les fonctions logiques : [vers le lien](./fonctions_logiques/description.md)
 ## Tests :
 ![image](./Prise%20en%20main/image.jpeg)
